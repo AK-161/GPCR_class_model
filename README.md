@@ -5,6 +5,7 @@ Data set used is of all human GPCRs avaliable on GPCR database, biochemical prop
 
 Dataset taken from GPCRdb ("https://gpcrdb.org/services/receptorlist/"), code for data download in data_setup.ipynb
 
-Could be useful for unclassified GPCRs 
+Could be useful for unclassified GPCRs that remain which don't neatly fit into any of the classes, looks past simple sequence
+homology
 
 
